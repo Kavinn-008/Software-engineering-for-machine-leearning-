@@ -68,26 +68,7 @@ This repository helps me understand and practice each part of that flow.
 
 ## What This Repository Contains
 
-### 1. Git and GitHub
-
-Git is used to manage code, track changes, and collaborate with others.
-
-Topics:
-
-* Git basics
-* Commits
-* Branches
-* Pull requests
-* Repository organization
-* Collaboration workflow
-
-Why this matters for ML:
-
-ML projects involve code, experiments, notebooks, datasets, models, and documentation. Git helps manage all of them properly.
-
----
-
-### 2. Frontend Basics
+### 1. Frontend Basics
 
 Frontend is the part of an application that users interact with.
 
@@ -111,7 +92,7 @@ The goal is not to become a frontend expert, but to build simple and useful inte
 
 ---
 
-### 3. Backend Basics
+### 2. Backend Basics
 
 Backend is the part of an application that handles logic, requests, and communication between different parts of the system.
 
@@ -135,7 +116,7 @@ User Input → Backend → ML Model → Prediction → User
 
 ---
 
-### 4. APIs
+### 3. APIs
 
 APIs allow different parts of an application to communicate with each other.
 
@@ -162,7 +143,7 @@ Output: model prediction
 
 ---
 
-### 5. Databases
+### 4. Databases
 
 Databases are used to store and retrieve information.
 
@@ -187,7 +168,7 @@ ML products may need to store:
 
 ---
 
-### 6. Deployment
+### 5. Deployment
 
 Deployment makes an application available for others to use.
 
@@ -207,6 +188,25 @@ Deployment helps turn a local ML project into a usable product.
 
 ---
 
+### 6. Git and GitHub
+
+Git is used to manage code, track changes, and collaborate with others.
+
+Topics:
+
+* Git basics
+* Commits
+* Branches
+* Pull requests
+* Repository organization
+* Collaboration workflow
+
+Why this matters for ML:
+
+ML projects involve code, experiments, notebooks, datasets, models, and documentation. Git helps manage all of them properly.
+
+---
+
 ### 7. ML Product Architecture
 
 This section focuses on understanding how real ML systems are structured.
@@ -222,8 +222,6 @@ Topics:
 Goal:
 
 To understand how different engineering parts work together in a Machine Learning product.
-
----
 
 ## What This Repository Is Not
 
